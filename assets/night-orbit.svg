@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="dkTitle dkDesc">
+  <title id="dkTitle">Eclipse Orbit - Animated Dark Background</title>
+  <desc id="dkDesc">A deep-black moon wrapped in a burnt-orange eclipse ring, with a cream butterfly, slow orbits, twinkling stars, glowing paw prints and a shooting star on a dark night.</desc>
+  <defs>
+    <radialGradient id="dkBg" cx="72%" cy="44%" r="82%">
+      <stop offset="0" stop-color="#35160d"/>
+      <stop offset="0.38" stop-color="#19100d"/>
+      <stop offset="1" stop-color="#080808"/>
+    </radialGradient>
+    <linearGradient id="dkOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fa6c2d"/>
+      <stop offset="0.5" stop-color="#e2511d"/>
+      <stop offset="1" stop-color="#bb3810"/>
+    </linearGradient>
+    <radialGradient id="dkMoon" cx="36%" cy="30%" r="82%">
+      <stop offset="0" stop-color="#2d1b14"/>
+      <stop offset="0.56" stop-color="#17110f"/>
+      <stop offset="1" stop-color="#09090a"/>
+    </radialGradient>
+    <linearGradient id="dkHill" x1="0" y1="0" x2="0.95" y2="1">
+      <stop offset="0" stop-color="#21130e"/>
+      <stop offset="0.55" stop-color="#110d0b"/>
+      <stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <linearGradient id="dkShoot" gradientUnits="userSpaceOnUse" x1="-170" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff4e4" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#fff4e4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#fff8ef"/>
+    </linearGradient>
+    <pattern id="dkDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.35" fill="#fff6e8"/>
+    </pattern>
+    <clipPath id="dkOrangeClip">
+      <circle cx="1362" cy="512" r="374"/>
+    </clipPath>
+    <clipPath id="dkMoonClip">
+      <circle cx="1428" cy="472" r="306"/>
+    </clipPath>
+    <path id="dkSpark" d="M0 -18 C3 -6 6 -3 18 0 C6 3 3 6 0 18 C-3 6 -6 3 -18 0 C-6 -3 -3 -6 0 -18 Z"/>
+    <g id="dkPaw">
+      <path d="M0 8 C-10 8 -17 1 -16 -7 C-14 -16 -6 -23 0 -33 C6 -23 14 -16 16 -7 C17 1 10 8 0 8 Z"/>
+      <circle cx="-19" cy="-20" r="6"/>
+      <circle cx="-7" cy="-34" r="6"/>
+      <circle cx="7" cy="-34" r="6"/>
+      <circle cx="19" cy="-20" r="6"/>
+    </g>
+  </defs>
+  <style><![CDATA[
+    .dk-orbit { animation: dk-spin 32s linear infinite; transform-origin: 1362px 512px; }
+    .dk-orbit-tilt { animation: dk-spin-rev 46s linear infinite; transform-origin: 1362px 512px; }
+    .dk-butterfly { animation: dk-butterfly-drift 5.6s ease-in-out infinite alternate; }
+    .dk-wing-l { animation: dk-flap 0.7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: right center; }
+    .dk-wing-r { animation: dk-flap 0.7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: left center; }
+    .dk-twinkle { animation: dk-twinkle 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .dk-delay-1 { animation-delay: -0.9s; animation-duration: 3.1s; }
+    .dk-delay-2 { animation-delay: -1.8s; animation-duration: 4.2s; }
+    .dk-delay-3 { animation-delay: -2.6s; animation-duration: 3.4s; }
+    .dk-delay-4 { animation-delay: -3.3s; animation-duration: 4.8s; }
+    .dk-shooting-star { opacity: 0; animation: dk-shoot 9s ease-out 2.1s infinite; }
+    .dk-flow { animation: dk-dash 16s linear infinite; }
+    .dk-sprig { animation: dk-sway 5.8s ease-in-out infinite alternate; transform-origin: 1818px 940px; }
+    .dk-paw-step { opacity: 0.22; animation: dk-paw-step 6.5s ease-in-out infinite; }
+    .dk-paw-1 { animation-delay: 0.2s; }
+    .dk-paw-2 { animation-delay: 1.1s; }
+    .dk-paw-3 { animation-delay: 2s; }
+    .dk-paw-4 { animation-delay: 2.9s; }
+    @keyframes dk-spin { to { transform: rotate(360deg); } }
+    @keyframes dk-spin-rev { to { transform: rotate(-360deg); } }
+    @keyframes dk-butterfly-drift {
+      0% { transform: translate(-14px, -5px) rotate(-6deg); }
+      100% { transform: translate(10px, -20px) rotate(7deg); }
+    }
+    @keyframes dk-flap { from { transform: scaleX(1); } to { transform: scaleX(0.42); } }
+    @keyframes dk-twinkle {
+      0%, 100% { opacity: 0.28; transform: scale(0.76); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+    @keyframes dk-shoot {
+      0%, 70% { opacity: 0; transform: translate(0, 0); }
+      73% { opacity: 1; }
+      85% { opacity: 0.95; transform: translate(350px, 180px); }
+      91%, 100% { opacity: 0; transform: translate(430px, 220px); }
+    }
+    @keyframes dk-dash { to { stroke-dashoffset: -360; } }
+    @keyframes dk-sway {
+      from { transform: rotate(-1.8deg); }
+      to { transform: rotate(2.2deg); }
+    }
+    @keyframes dk-paw-step {
+      0%, 15%, 100% { opacity: 0.2; }
+      35%, 68% { opacity: 0.78; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dk-orbit, .dk-orbit-tilt, .dk-butterfly, .dk-wing-l, .dk-wing-r,
+      .dk-twinkle, .dk-shooting-star,
+      .dk-flow, .dk-sprig, .dk-paw-step { animation: none !important; }
+      .dk-paw-step { opacity: 0.55; }
+    }
+  ]]></style>
+
+  <rect width="1920" height="1080" fill="url(#dkBg)"/>
+  <rect width="1920" height="1080" fill="url(#dkDots)" opacity="0.035"/>
+
+  <g fill="none">
+    <circle cx="1362" cy="512" r="624" stroke="#f8eee2" stroke-width="2" opacity="0.055"/>
+    <circle cx="1362" cy="512" r="520" stroke="#f8eee2" stroke-width="2" opacity="0.075"/>
+    <circle cx="1362" cy="512" r="474" stroke="#e2511d" stroke-width="2" opacity="0.22"/>
+    <path d="M30 370 C260 230 492 164 724 194 C914 219 1008 315 1090 410" stroke="#f8eee2" stroke-width="2" opacity="0.11"/>
+    <path d="M48 330 C276 190 500 132 718 158" stroke="#e2511d" stroke-width="2" opacity="0.24"/>
+  </g>
+
+  <g transform="rotate(-16 1362 512)">
+    <g class="dk-orbit-tilt" fill="none">
+      <ellipse cx="1362" cy="512" rx="520" ry="142" stroke="#f8eee2" stroke-width="2" opacity="0.25"/>
+      <g transform="translate(1882 512)">
+        <circle r="14" fill="#f8eee2"/>
+        <circle r="5" fill="#15110f"/>
+      </g>
+    </g>
+  </g>
+
+  <g class="dk-orbit" fill="none">
+    <circle cx="1362" cy="512" r="432" stroke="#f8eee2" stroke-width="2" stroke-dasharray="3 20" stroke-linecap="round" opacity="0.42"/>
+    <g transform="translate(1794 512)">
+      <circle r="14" fill="#f8eee2"/>
+      <circle cx="-4" cy="-3" r="4" fill="#e2511d"/>
+    </g>
+    <g transform="translate(930 512)">
+      <circle r="10" fill="#e2511d" stroke="#f8eee2" stroke-width="3"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M0 956 C182 914 378 954 574 1080 L0 1080 Z" fill="#e2511d" opacity="0.14"/>
+    <path d="M0 956 C182 914 378 954 574 1080" fill="none" stroke="#ff8c55" stroke-width="3" opacity="0.24"/>
+    <path d="M0 1008 C190 968 382 1012 642 1080 L0 1080 Z" fill="#070707"/>
+  </g>
+
+  <g fill="none">
+    <path class="dk-flow" d="M78 884 C252 896 432 802 626 735 C808 672 976 696 1104 644" stroke="#f8eee2" stroke-width="3" stroke-dasharray="2 18" stroke-linecap="round" opacity="0.22"/>
+    <path d="M128 250 C248 174 358 150 468 158" stroke="#f8eee2" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round" opacity="0.2"/>
+  </g>
+  <g>
+    <circle cx="626" cy="735" r="7" fill="#e2511d"/>
+    <circle cx="956" cy="676" r="4" fill="#f8eee2"/>
+    <circle cx="468" cy="158" r="5" fill="#f8eee2"/>
+    <circle cx="78" cy="884" r="5" fill="#e2511d"/>
+  </g>
+
+  <g>
+    <g transform="translate(148 172) scale(0.78)"><use class="dk-twinkle dk-delay-1" href="#dkSpark" fill="#f8eee2"/></g>
+    <g transform="translate(432 116) scale(0.42)"><use class="dk-twinkle dk-delay-2" href="#dkSpark" fill="#e2511d"/></g>
+    <g transform="translate(724 292) scale(0.55)"><use class="dk-twinkle dk-delay-3" href="#dkSpark" fill="#f8eee2"/></g>
+    <g transform="translate(92 474) scale(0.48)"><use class="dk-twinkle dk-delay-4" href="#dkSpark" fill="#f8eee2"/></g>
+    <g transform="translate(1054 198) scale(0.4)"><use class="dk-twinkle dk-delay-2" href="#dkSpark" fill="#e2511d"/></g>
+    <g transform="translate(872 318) scale(0.32)"><use class="dk-twinkle dk-delay-1" href="#dkSpark" fill="#f8eee2"/></g>
+    <g transform="translate(642 430) scale(0.26)"><use class="dk-twinkle dk-delay-3" href="#dkSpark" fill="#e2511d"/></g>
+    <g transform="translate(306 624) scale(0.3)"><use class="dk-twinkle dk-delay-4" href="#dkSpark" fill="#f8eee2"/></g>
+    <circle cx="274" cy="290" r="4" fill="#f8eee2" opacity="0.72"/>
+    <circle cx="560" cy="238" r="3" fill="#f8eee2" opacity="0.55"/>
+    <circle cx="812" cy="128" r="3" fill="#e2511d" opacity="0.8"/>
+    <circle cx="189" cy="704" r="4" fill="#f8eee2" opacity="0.42"/>
+    <circle cx="74" cy="626" r="3" fill="#f8eee2" opacity="0.58"/>
+    <circle cx="1194" cy="114" r="3" fill="#f8eee2" opacity="0.6"/>
+    <circle cx="1004" cy="326" r="4" fill="#f8eee2" opacity="0.35"/>
+  </g>
+
+  <g transform="translate(438 148) rotate(28)">
+    <g class="dk-shooting-star">
+      <line x1="0" y1="0" x2="-170" y2="0" stroke="url(#dkShoot)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="7" fill="#fff8ef"/>
+      <circle cx="0" cy="0" r="15" fill="#e2511d" opacity="0.3"/>
+    </g>
+  </g>
+
+  <g fill="#e2511d">
+    <g transform="translate(144 936) rotate(-24) scale(0.82)"><g class="dk-paw-step dk-paw-1"><use href="#dkPaw"/></g></g>
+    <g transform="translate(228 918) rotate(-17) scale(0.72)"><g class="dk-paw-step dk-paw-2"><use href="#dkPaw"/></g></g>
+    <g transform="translate(306 906) rotate(-10) scale(0.62)"><g class="dk-paw-step dk-paw-3"><use href="#dkPaw"/></g></g>
+    <g transform="translate(374 899) rotate(-4) scale(0.52)"><g class="dk-paw-step dk-paw-4"><use href="#dkPaw"/></g></g>
+  </g>
+
+  <g>
+    <circle cx="1362" cy="512" r="374" fill="url(#dkOrange)"/>
+    <g clip-path="url(#dkOrangeClip)">
+      <path d="M918 594 C1110 706 1604 792 1832 566 L1832 920 L918 920 Z" fill="#a6300a" opacity="0.48"/>
+      <path d="M934 704 C1170 790 1554 840 1824 688" fill="none" stroke="#ff9a63" stroke-width="8" opacity="0.32"/>
+      <rect x="948" y="400" width="860" height="560" fill="url(#dkDots)" opacity="0.1"/>
+    </g>
+    <circle cx="1362" cy="512" r="374" fill="none" stroke="#f8eee2" stroke-width="2" opacity="0.28"/>
+
+    <circle cx="1428" cy="472" r="306" fill="url(#dkMoon)"/>
+    <g clip-path="url(#dkMoonClip)" fill="none">
+      <circle cx="1428" cy="472" r="260" stroke="#f8eee2" stroke-width="2" stroke-dasharray="4 10" opacity="0.16"/>
+      <circle cx="1428" cy="472" r="204" stroke="#e2511d" stroke-width="3" opacity="0.48"/>
+      <circle cx="1428" cy="472" r="140" stroke="#f8eee2" stroke-width="2" opacity="0.12"/>
+    </g>
+    <g clip-path="url(#dkMoonClip)">
+      <rect x="1468" y="492" width="300" height="300" fill="url(#dkDots)" opacity="0.14"/>
+    </g>
+    <path d="M1198 316 C1236 254 1298 210 1368 198" fill="none" stroke="#e2511d" stroke-width="8" stroke-linecap="round" opacity="0.94"/>
+    <circle cx="1428" cy="472" r="292" fill="none" stroke="#e2511d" stroke-width="3" opacity="0.46"/>
+    <circle cx="1428" cy="472" r="306" fill="none" stroke="#f8eee2" stroke-width="2" opacity="0.2"/>
+  </g>
+
+  <g>
+    <g transform="translate(1228 510)">
+      <g class="dk-butterfly">
+        <path d="M-4 -14 C-16 -31 -23 -33 -26 -27 M4 -14 C16 -31 23 -33 26 -27" fill="none" stroke="#17120f" stroke-width="4" stroke-linecap="round"/>
+        <g class="dk-wing-l">
+          <path d="M-3 -6 C-28 -52 -69 -48 -66 -14 C-63 14 -28 28 -4 10 Z" fill="#fff4e4" stroke="#17120f" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="-39" cy="-13" r="10" fill="#e2511d"/>
+          <circle cx="-37" cy="7" r="5" fill="#e2511d" opacity="0.78"/>
+        </g>
+        <g class="dk-wing-r">
+          <path d="M3 -6 C28 -52 69 -48 66 -14 C63 14 28 28 4 10 Z" fill="#fff4e4" stroke="#17120f" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="39" cy="-13" r="10" fill="#e2511d"/>
+          <circle cx="37" cy="7" r="5" fill="#e2511d" opacity="0.78"/>
+        </g>
+        <ellipse cx="0" cy="1" rx="6" ry="21" fill="#17120f"/>
+        <circle cx="-2" cy="-14" r="7" fill="#e2511d" stroke="#17120f" stroke-width="3"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#e2511d" stroke-linecap="round" opacity="0.65">
+      <path d="M1134 557 C1116 567 1105 580 1100 597" stroke-width="4" stroke-dasharray="2 12"/>
+      <path d="M1164 465 C1150 447 1132 438 1112 436" stroke-width="3" stroke-dasharray="2 10"/>
+    </g>
+  </g>
+
+
+
+
+  <g>
+    <path d="M760 1080 C920 965 1110 852 1350 848 C1500 845 1635 878 1750 930 C1825 964 1885 976 1920 960 L1920 1080 Z" fill="url(#dkHill)"/>
+    <path d="M760 1080 C920 965 1110 852 1350 848 C1500 845 1635 878 1750 930 C1825 964 1885 976 1920 960" fill="none" stroke="#e2511d" stroke-width="5" opacity="0.85"/>
+    <path d="M748 1080 C940 996 1118 938 1284 952 C1444 966 1556 1016 1652 1080 Z" fill="#090807" opacity="0.72"/>
+    <g fill="none" stroke="#e2511d" stroke-width="4" stroke-linecap="round" opacity="0.72">
+      <path d="M1118 960 C1120 946 1118 932 1110 922"/>
+      <path d="M1129 957 C1134 947 1138 939 1144 933"/>
+      <path d="M1104 964 C1095 955 1090 947 1088 938"/>
+    </g>
+
+    <g class="dk-sprig">
+      <path d="M1818 940 C1828 870 1810 812 1842 748 C1852 728 1861 712 1858 692" fill="none" stroke="#f8eee2" stroke-width="5" stroke-linecap="round"/>
+      <g stroke="#f8eee2" stroke-width="3.5" stroke-linejoin="round">
+        <path d="M1830 834 C1800 822 1780 794 1784 764 C1817 771 1838 796 1830 834 Z" fill="#e2511d"/>
+        <path d="M1836 802 C1858 780 1880 776 1894 790 C1876 812 1856 818 1836 802 Z" fill="#f8eee2"/>
+        <path d="M1835 750 C1806 738 1792 710 1798 686 C1825 694 1845 718 1835 750 Z" fill="#f8eee2"/>
+        <path d="M1848 732 C1872 712 1894 710 1908 724 C1891 746 1868 749 1848 732 Z" fill="#e2511d"/>
+        <path d="M1858 700 C1840 674 1844 644 1862 628 C1880 650 1878 678 1858 700 Z" fill="#f8eee2"/>
+      </g>
+      <g fill="none" stroke="#17120f" stroke-width="3" stroke-linecap="round">
+        <path d="M1827 824 C1814 806 1802 789 1793 777"/>
+        <path d="M1844 748 C1828 730 1815 715 1808 701"/>
+      </g>
+    </g>
+  </g>
+</svg>
