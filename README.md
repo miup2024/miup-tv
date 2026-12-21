@@ -7,7 +7,7 @@
 **为电视大屏打造的极简桌面启动器**
 
 [![Platform](https://img.shields.io/badge/Android-6.0%2B-3DDC84?logo=android&logoColor=white)](#)
-[![Version](https://img.shields.io/badge/version-1.0.2-E2511D)](#)
+[![Version](https://img.shields.io/badge/version-1.0.3-E2511D)](#)
 [![Release](https://img.shields.io/github/v/release/miup2024/miup-tv?color=E2511D&label=release)](https://github.com/miup2024/miup-tv/releases/latest)
 
 [**⬇️ 下载最新版本**](https://github.com/miup2024/miup-tv/releases/latest) · [功能特性](#-功能特性) · [使用说明](#-使用说明) · [常见问题](#-常见问题)
@@ -209,6 +209,12 @@
 ## 📝 版本记录
 
 完整更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+### v1.0.3
+
+- 接入应用内更新：从 GitHub Releases 检测新版本，应用内直接下载并调起安装
+- 更新磁贴状态：正在检查更新 / 已是最新版本 / 发现新版本 / 下载进度 / 点击安装更新
+- 增加 GitHub API 不可用时的 releases 页面兜底检测
 
 ### v1.0.2
 
