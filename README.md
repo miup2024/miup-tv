@@ -24,6 +24,30 @@
 - 🎨 **动态壁纸**：内置 5 套纯矢量动态场景，全部支持深色 / 浅色双主题，跟随应用主题自动切换。
 - 🧩 **开箱即用**：下载 APK 安装即可使用，无需配置，无需电脑。
 
+## 🖼️ 界面预览
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/home.png" alt="首页" /><br/><sub><b>首页</b> · 影视推荐 + 应用 Dock</sub></td>
+    <td width="50%"><img src="assets/screenshots/quicksettings.png" alt="快捷设置" /><br/><sub><b>快捷设置</b> · 网络 / 守护进程 / 主题 / 输入源 / 背景 / 更新</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/apps.png" alt="全部应用" /><br/><sub><b>全部应用</b> · 应用网格与常用应用</sub></td>
+    <td width="50%"><img src="assets/screenshots/background.png" alt="背景设置" /><br/><sub><b>背景设置</b> · 影视墙 / 动态壁纸 / 图片 / 视频</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/dynamic-ridge.png" alt="暮色山脊" /><br/><sub><b>动态壁纸</b> · 暮色山脊</sub></td>
+    <td width="50%"><img src="assets/screenshots/dynamic-aurora.png" alt="极光" /><br/><sub><b>动态壁纸</b> · 极光</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/dynamic-starfield.png" alt="星海" /><br/><sub><b>动态壁纸</b> · 星海</sub></td>
+    <td width="50%"><img src="assets/screenshots/dynamic-abyss.png" alt="深海光" /><br/><sub><b>动态壁纸</b> · 深海光</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/screenshots/lockscreen.png" alt="锁屏 / 屏保" width="760" /><br/><sub><b>锁屏 / 屏保</b> · 大时钟与农历</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## ✨ 功能特性
