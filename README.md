@@ -7,7 +7,7 @@
 **为电视大屏打造的极简桌面启动器**
 
 [![Platform](https://img.shields.io/badge/Android-6.0%2B-3DDC84?logo=android&logoColor=white)](#)
-[![Version](https://img.shields.io/badge/version-1.0.3-E2511D)](#)
+[![Version](https://img.shields.io/badge/version-1.0.4-E2511D)](#)
 [![Release](https://img.shields.io/github/v/release/miup2024/miup-tv?color=E2511D&label=release)](https://github.com/miup2024/miup-tv/releases/latest)
 
 [**⬇️ 下载最新版本**](https://github.com/miup2024/miup-tv/releases/latest) · [功能特性](#-功能特性) · [使用说明](#-使用说明) · [常见问题](#-常见问题)
@@ -170,6 +170,13 @@
 
 若系统偶尔回到自带桌面，可在快捷设置中开启「**守护进程**」，并按照提示开启无障碍权限，即可保持米扑 TV 为默认桌面。
 
+> 小米电视 Android 6 还需允许「使用情况访问」，守护才能在 PatchWall 不发窗口事件时识别前台。可在系统设置中授权，或在电脑上执行：
+>
+> ```bash
+> adb shell pm grant fun.miup.launcher android.permission.WRITE_SECURE_SETTINGS
+> adb shell appops set fun.miup.launcher GET_USAGE_STATS allow
+> ```
+
 ---
 
 ## ❓ 常见问题
@@ -209,6 +216,16 @@
 ## 📝 版本记录
 
 完整更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+### v1.0.4
+
+- 全新应用图标与 TV Banner
+- 动态壁纸全面支持深色 / 浅色双主题，「星夜与暖阳」设为默认壁纸
+- 接入应用内更新：从 GitHub Releases 检查、下载并安装新版本
+- 优化快捷设置、背景设置与界面设置的布局、焦点和滚动
+- 修复小米电视按 Home 偶发回到系统桌面：适配按键过滤竞争，并在 PatchWall 不发窗口事件时用使用情况统计兜底
+- 修复开机后不进入米扑桌面：补齐开机广播权限，开机自动恢复守护并拉起首页
+- 双击 Home 仍可打开最近任务
 
 ### v1.0.3
 
